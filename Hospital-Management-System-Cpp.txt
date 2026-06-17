@@ -1,0 +1,6 @@
+﻿Build started at 4:36 PM...
+1>------ Build started: Project: Hospital-Management-System-Cpp, Configuration: Debug x64 ------
+1>  Hospital-Management-System-Cpp.cpp
+1>  Hospital-Management-System-Cpp.vcxproj -> C:\Users\MH\source\repos\Hospital-Management-System-Cpp\x64\Debug\Hospital-Management-System-Cpp.exe
+========== Build: 1 succeeded, 0 failed, 0 up-to-date, 0 skipped ==========
+========== Build completed at 4:36 PM and took 07.351 seconds ==========
